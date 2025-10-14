@@ -31,6 +31,7 @@ module.exports = [
     config: {
       enabled: true,
       origin: [
+        "https://blog.authenlink.com",
         "https://blog-frontend-nine-henna.vercel.app",
         "https://blog-frontend-fzcervfhy-hugos-projects-33858595.vercel.app",
         "http://localhost:3000",
