@@ -9,6 +9,7 @@ module.exports = [
       origin: [
         "https://blog-frontend-fzcervfhy-hugos-projects-33858595.vercel.app",
         "http://localhost:3000",
+        "http://localhost:3004",
       ],
       credentials: true,
     },
